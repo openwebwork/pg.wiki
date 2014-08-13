@@ -22,9 +22,9 @@
 22.  choicemacro
 23.  parametricLine and parametricPlane
 24.  prime and functionPrime
-25.  tables
+25.  tables (union?  pcc?) 
 26.  graphmacros (seems like this should be more than one thing?)
 27.  contexts (which contexts?)
 28.  matrix macros
-29.  
-30.  
+29.  CAPA ? 
+30.  proof problems ? 
