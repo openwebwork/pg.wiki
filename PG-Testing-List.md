@@ -1,4 +1,4 @@
-1.  Real object - 
+1.  Real object
 2.  Formula object
 3.  Matrix object
 4.  Vector object and Point objects
